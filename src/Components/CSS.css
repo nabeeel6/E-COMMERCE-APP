@@ -1,0 +1,15 @@
+.nav-link.active {
+  color: rgb(237, 214, 82) !important;
+
+}
+
+.nav-link:hover{
+    background-color: rgb(6, 40, 160); /* Keep button background same */
+  background: linear-gradient(to right, blue, gold);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+}
+.cart{
+  color:rgba(6, 40, 160, 1);
+}
